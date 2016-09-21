@@ -1,40 +1,26 @@
 
 
-# Tradelab api guide for Salesforce
+# Tradelab api guide for Eulerian
 
-### Insertion Orders
+### Advertisers
 
-- [List insertion orders](https://github.com/fasomann/eulerian/wiki/%5BInsertionOrder%5D-List)
-- [View insertion order](https://github.com/fasomann/eulerian/wiki/%5BInsertionOrder%5D-View-Details)
+- [View advertiser by Appnexus id](https://github.com/fasomann/eulerian/wiki/%5BAdvertiser%5D-View-advertiser-by-Appnexus-Identifier)
 
-### Operations
+### Segments
 
-- [List operations](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-List-operations)
-- [Get an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Get-an-operation)
-- [Create an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Create-an-operation)
-- [Update an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Update-operation)
-- [Delete an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Delete-an-operation)
-- [Bind an operation to a scenario](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Bind-an-operation-to-a-scenario)
-- [Unbind an operation from a scenario](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Unbind-an-operation-from-a-scenario)
-- [Synchronize an operation to AppNexus](https://github.com/fasomann/eulerian/wiki/Synchronize-an-operation-to-AppNexus)
+- [List AppNexus segments](https://github.com/fasomann/eulerian/wiki/%5BSegment%5D-List-Appnexus-Segments)
+- [View AppNexus segment](https://github.com/fasomann/eulerian/wiki/%5BSegment%5D-View-Appnexus-Segment)
+- [Create AppNexus segment](https://github.com/fasomann/eulerian/wiki/%5BSegment%5D-Create-Appnexus-Segment)
 
-### Scenarios
+### Reports generalities
 
-- [List scenarios](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-List-scenarios)
-- [Get an scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Get-a-scenario)
-- [Create a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Create-a-scenario)
-- [Update a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Update-a-scenario)
-- [Delete a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Delete-a-scenario)
+- [Report creation](https://github.com/fasomann/eulerian/wiki/%5BDashboard%5D-Report-creation)
+- [Report viewing](https://github.com/fasomann/eulerian/wiki/%5BDashboard%5D-Report-viewing)
+- [Report Http codes](https://github.com/fasomann/eulerian/wiki/%5BDashboard%5D-Report-http-codes)
 
-### Strategies
+### Analytics Reports
 
-- [List strategies](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-List-the-strategies)
-- [Get an strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Get-a-strategy)
-- [Create a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Create-a-strategy)
-- [Update a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Update-a-strategy)
-- [Delete a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Delete-a-strategy)
-- [Understand strategy generation](https://github.com/fasomann/eulerian/wiki/Understand-strategies's-generation)
-- [Bind a creative](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-Bind-Creative)
-- [Unbind a creative](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-Unbind-Creative)
-- [List bound creatives](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-List-Bound-Creatives)
+- [Filter by dimension values](https://github.com/fasomann/eulerian/wiki/%5BAnalytics-Reports%5D-Filter-by-dimension-values)
+- [Report creation](https://github.com/fasomann/eulerian/wiki/%5BAnalytics-Reports%5D-Report-creation)
+- [Report viewing](https://github.com/fasomann/eulerian/wiki/%5BAnalytics-Reports%5D-Report-viewing)
 
