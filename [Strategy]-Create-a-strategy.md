@@ -96,13 +96,13 @@ X-UI
 
  * `country` = Array of objects
 
-   The geo-targeted country of the strategy. The format of the country is an array of objects: `[{"action":"include/exclude","country":["code_country",...]}]`. `code_country` must respect the [ISO 3166-2](http://www.iso.org/iso/fr/home/standards/country_codes/updates_on_iso_3166.htm?show=tab3). For the list of the countries, see https://github.com/tradelab/v2/wiki/%5BCountries%5D-List-countries.
+   The geo-targeted country of the strategy. The format of the country is an array of objects: `[{"action":"include/exclude","country":["code_country",...]}]`. `code_country` must respect the [ISO 3166-2](http://www.iso.org/iso/fr/home/standards/country_codes/updates_on_iso_3166.htm?show=tab3). For the list of the countries, see https://github.com/fasomann/eulerian/wiki/%5BCountries%5D-List-countries.
 
 ***
 
  * `region` = Array of objects
 
-   The geo-targeted region of the strategy. The format of the region is an array of objects: `[{"action":"include/exclude","region":["code_region",...]}]`. For the list of the level1_iso_3166_2 regions, see https://github.com/tradelab/v2/wiki/%5BRegions%5D-List-Regions.
+   The geo-targeted region of the strategy. The format of the region is an array of objects: `[{"action":"include/exclude","region":["code_region",...]}]`. For the list of the level1_iso_3166_2 regions, see https://github.com/fasomann/eulerian/wiki/%5BRegions%5D-List-Regions.
 
 ***
 

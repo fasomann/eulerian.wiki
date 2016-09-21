@@ -1,39 +1,39 @@
 
 ## Insertion Orders
 
-- [List insertion orders](guide:[InsertionOrder]-List.md)
-- [View insertion order](guide:[InsertionOrder]-View-Details.md)
+- [List insertion orders](https://github.com/fasomann/eulerian/wiki/%5BInsertionOrder%5D-List)
+- [View insertion order](https://github.com/fasomann/eulerian/wiki/%5BInsertionOrder%5D-View-Details)
 
 
 ## Operations
 
-- [List operations](guide:[Operation]-List-operations.md)
-- [Get an operation](guide:[Operation]-Get-an-operation.md)
-- [Create an operation](guide:[Operation]-Create-an-operation.md)
-- [Update an operation](guide:[Operation]-Update-operation.md)
-- [Delete an operation](guide:[Operation]-Delete-an-operation.md)
-- [Bind an operation to a scenario](guide:[Operation]-Bind-an-operation-to-a-scenario.md)
-- [Unbind an operation from a scenario](guide:[Operation]-Unbind-an-operation-from-a-scenario.md)
-- [Synchronize an operation to AppNexus](guide:Synchronize-an-operation-to-AppNexus.md)
+- [List operations](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-List-operations)
+- [Get an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Get-an-operation)
+- [Create an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Create-an-operation)
+- [Update an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Update-operation)
+- [Delete an operation](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Delete-an-operation)
+- [Bind an operation to a scenario](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Bind-an-operation-to-a-scenario)
+- [Unbind an operation from a scenario](https://github.com/fasomann/eulerian/wiki/%5BOperation%5D-Unbind-an-operation-from-a-scenario)
+- [Synchronize an operation to AppNexus](https://github.com/fasomann/eulerian/wiki/Synchronize-an-operation-to-AppNexus)
 
 
 ## Scenarios
 
-- [List scenarios](guide:[Scenario]-List-scenarios.md)
-- [Get an scenario](guide:[Scenario]-Get-a-scenario.md)
-- [Create a scenario](guide:[Scenario]-Create-a-scenario.md)
-- [Update a scenario](guide:[Scenario]-Update-a-scenario.md)
-- [Delete a scenario](guide:[Scenario]-Delete-a-scenario.md)
+- [List scenarios](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-List-scenarios)
+- [Get an scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Get-a-scenario)
+- [Create a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Create-a-scenario)
+- [Update a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Update-a-scenario)
+- [Delete a scenario](https://github.com/fasomann/eulerian/wiki/%5BScenario%5D-Delete-a-scenario)
 
 
 ## Strategies
 
-- [List strategies](guide:[Strategy]-List-the-strategies.md)
-- [Get an strategy](guide:[Strategy]-Get-a-strategy.md)
-- [Create a strategy](guide:[Strategy]-Create-a-strategy.md)
-- [Update a strategy](guide:[Strategy]-Update-a-strategy.md)
-- [Delete a strategy](guide:[Strategy]-Delete-a-strategy.md)
-- [Understand strategy generation](guide:Understand-strategies's-generation.md)
-- [Bind a creative](guide:[Creative]-Bind-Creative.md)
-- [Unbind a creative](guide:[Creative]-Unbind-Creative.md)
-- [List bound creatives](guide:[Creative]-List-Bound-Creatives.md)
+- [List strategies](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-List-the-strategies)
+- [Get an strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Get-a-strategy)
+- [Create a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Create-a-strategy)
+- [Update a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Update-a-strategy)
+- [Delete a strategy](https://github.com/fasomann/eulerian/wiki/%5BStrategy%5D-Delete-a-strategy)
+- [Understand strategy generation](https://github.com/fasomann/eulerian/wiki/Understand-strategies's-generation)
+- [Bind a creative](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-Bind-Creative)
+- [Unbind a creative](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-Unbind-Creative)
+- [List bound creatives](https://github.com/fasomann/eulerian/wiki/%5BCreative%5D-List-Bound-Creatives)

@@ -34,7 +34,7 @@ X-UI
 
 ***
 
- * `timezone` = string - to list the allowed values, see https://github.com/tradelab/v2/wiki/%5BTimezones%5D-List-timezones 
+ * `timezone` = string - to list the allowed values, see https://github.com/fasomann/eulerian/wiki/%5BTimezones%5D-List-timezones 
 
     The timezone date of the operation.
 
