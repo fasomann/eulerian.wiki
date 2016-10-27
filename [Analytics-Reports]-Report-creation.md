@@ -61,6 +61,7 @@ X-Access-Token
 * view_measured_imps
 * view_rate
 * view_measurement_rate
+* cr
 
 ### Parameters optional
 

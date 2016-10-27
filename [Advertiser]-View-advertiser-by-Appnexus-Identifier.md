@@ -10,6 +10,8 @@ Get the details of an advertiser by his appnexus id.
 
 Note that "activeSince" key corresponds to the oldest start date of advertiser's insertion orders.
 
+Also note that "logo_name" key value is null if the advertiser hasn't a logo.
+
 ### Method
 
 GET
@@ -48,6 +50,7 @@ curl -X GET -H "X-Access-Token: 19f1f4630470231899dde21aab3c527f" "http://api2.t
             "name": "Hello Bank",
             "timezone": "Europe/Amsterdam",
             "currency":"EUR",
+            "logo_name": "http://api2.tradelab.fr/resources/logos/hello_bank_logo.png",
             "appnexus_id": 314520,
             "dbm_id":433332,
             "country": "France",
@@ -75,6 +78,7 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
             "name": "Hello Bank",
             "timezone": "Europe/Amsterdam",
             "currency":"EUR",
+            "logo_name": "http://api2.tradelab.fr/resources/logos/hello_bank_logo.png",
             "appnexus_id": 314520,
             "dbm_id":433332,
             "country": "France",
